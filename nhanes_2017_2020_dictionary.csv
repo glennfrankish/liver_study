@@ -1,0 +1,138 @@
+cycle,component,variable_name,sas_label,description,target,source_file
+2017-2020,DEMO,SEQN,Respondent sequence number,Respondent sequence number.,Both males and females 0 YEARS - 150 YEARS,P_DEMO.htm
+2017-2020,DEMO,SDDSRVYR,Data release cycle,Data release cycle,Both males and females 0 YEARS - 150 YEARS,P_DEMO.htm
+2017-2020,DEMO,RIDSTATR,Interview/Examination status,Interview and examination status of the participant.,Both males and females 0 YEARS - 150 YEARS,P_DEMO.htm
+2017-2020,DEMO,RIAGENDR,Gender,Gender of the participant.,Both males and females 0 YEARS - 150 YEARS,P_DEMO.htm
+2017-2020,DEMO,RIDAGEYR,Age in years at screening,Age in years of the participant at the time of screening. Individuals 80 and over are topcoded at 80 years of age.,Both males and females 0 YEARS - 150 YEARS,P_DEMO.htm
+2017-2020,DEMO,RIDAGEMN,Age in months at screening - 0 to 24 mos,Age in months of the participant at the time of screening. Reported for persons aged 24 months or younger at the time of exam (or screening if not examined).,Both males and females 0 YEARS - 2 YEARS,P_DEMO.htm
+2017-2020,DEMO,RIDRETH1,Race/Hispanic origin,Recode of reported race and Hispanic origin information,Both males and females 0 YEARS - 150 YEARS,P_DEMO.htm
+2017-2020,DEMO,RIDRETH3,Race/Hispanic origin w/ NH Asian,"Recode of reported race and Hispanic origin information, with Non-Hispanic Asian Category",Both males and females 0 YEARS - 150 YEARS,P_DEMO.htm
+2017-2020,DEMO,RIDEXMON,Six-month time period,"Six month time period when the examination was performed - two categories: November 1 through April 30, May 1 through October 31.",Both males and females 0 YEARS - 150 YEARS,P_DEMO.htm
+2017-2020,DEMO,DMDBORN4,Country of birth,In what country {were you/was SP} born?,Both males and females 0 YEARS - 150 YEARS,P_DEMO.htm
+2017-2020,DEMO,DMDYRUSZ,Length of time in US,Length of time the participant has been in the US.,Both males and females 0 YEARS - 150 YEARS,P_DEMO.htm
+2017-2020,DEMO,DMDEDUC2,Education level - Adults 20+,What is the highest grade or level of school {you have/SP has} completed or the highest degree {you have/s/he has} received?,Both males and females 20 YEARS - 150 YEARS,P_DEMO.htm
+2017-2020,DEMO,DMDMARTZ,Marital status,Marital status,Both males and females 20 YEARS - 150 YEARS,P_DEMO.htm
+2017-2020,DEMO,RIDEXPRG,Pregnancy status at exam,Pregnancy status for females between 20 and 44 years of age at the time of MEC exam.,Females only 20 YEARS - 44 YEARS,P_DEMO.htm
+2017-2020,DEMO,SIALANG,Language of SP Interview,Language of the Sample Person Interview Instrument,Both males and females 0 YEARS - 150 YEARS,P_DEMO.htm
+2017-2020,DEMO,SIAPROXY,Proxy used in SP Interview?,Was a Proxy respondent used in conducting the Sample Person (SP) interview?,Both males and females 0 YEARS - 150 YEARS,P_DEMO.htm
+2017-2020,DEMO,SIAINTRP,Interpreter used in SP Interview?,Was an interpreter used to conduct the Sample Person (SP) interview?,Both males and females 0 YEARS - 150 YEARS,P_DEMO.htm
+2017-2020,DEMO,FIALANG,Language of Family Interview,Language of the Family Interview Instrument,Both males and females 0 YEARS - 150 YEARS,P_DEMO.htm
+2017-2020,DEMO,FIAPROXY,Proxy used in Family Interview?,Was a Proxy respondent used in conducting the Family Interview?,Both males and females 0 YEARS - 150 YEARS,P_DEMO.htm
+2017-2020,DEMO,FIAINTRP,Interpreter used in Family Interview?,Was an interpreter used to conduct the Family interview?,Both males and females 0 YEARS - 150 YEARS,P_DEMO.htm
+2017-2020,DEMO,MIALANG,Language of MEC Interview,Language of the MEC CAPI Interview Instrument,Both males and females 8 YEARS - 150 YEARS,P_DEMO.htm
+2017-2020,DEMO,MIAPROXY,Proxy used in MEC Interview?,Was a Proxy respondent used in conducting the MEC CAPI Interview?,Both males and females 8 YEARS - 150 YEARS,P_DEMO.htm
+2017-2020,DEMO,MIAINTRP,Interpreter used in MEC Interview?,Was an interpreter used to conduct the MEC CAPI interview?,Both males and females 8 YEARS - 150 YEARS,P_DEMO.htm
+2017-2020,DEMO,AIALANGA,Language of ACASI Interview,Language of the MEC ACASI Interview Instrument,Both males and females 8 YEARS - 69 YEARS,P_DEMO.htm
+2017-2020,DEMO,WTINTPRP,Full sample interview weight,Full sample interview weight,Both males and females 0 YEARS - 150 YEARS,P_DEMO.htm
+2017-2020,DEMO,WTMECPRP,Full sample MEC exam weight,Full sample MEC exam weight,Both males and females 0 YEARS - 150 YEARS,P_DEMO.htm
+2017-2020,DEMO,SDMVPSU,Masked variance pseudo-PSU,Masked variance unit pseudo-PSU variable for variance estimation,Both males and females 0 YEARS - 150 YEARS,P_DEMO.htm
+2017-2020,DEMO,SDMVSTRA,Masked variance pseudo-stratum,Masked variance unit pseudo-stratum variable for variance estimation,Both males and females 0 YEARS - 150 YEARS,P_DEMO.htm
+2017-2020,DEMO,INDFMPIR,Ratio of family income to poverty,A ratio of family income to poverty guidelines.,Both males and females 0 YEARS - 150 YEARS,P_DEMO.htm
+2017-2020,LUX,SEQN,Respondent sequence number,Respondent sequence number.,Both males and females 12 YEARS - 150 YEARS,P_LUX.htm
+2017-2020,LUX,LUAXSTAT,Elastography exam status,Elastography exam status.,Both males and females 12 YEARS - 150 YEARS,P_LUX.htm
+2017-2020,LUX,LUARXNC,Reason for partial exam,Reason for partial exam.,Both males and females 12 YEARS - 150 YEARS,P_LUX.htm
+2017-2020,LUX,LUARXND,Reason exam not done,Reason exam not done.,Both males and females 12 YEARS - 150 YEARS,P_LUX.htm
+2017-2020,LUX,LUARXIN,Reason ineligible,Reason ineligible.,Both males and females 12 YEARS - 150 YEARS,P_LUX.htm
+2017-2020,LUX,LUAPNME,Exam wand type,Exam wand type.,Both males and females 12 YEARS - 150 YEARS,P_LUX.htm
+2017-2020,LUX,LUANMVGP,Count:complete measures from final wand,Total number of complete measures retained (using final wand).,Both males and females 12 YEARS - 150 YEARS,P_LUX.htm
+2017-2020,LUX,LUANMTGP,Count:measures attempted with final wand,Total number of measures attempted (using final wand).,Both males and females 12 YEARS - 150 YEARS,P_LUX.htm
+2017-2020,LUX,LUXSMED,"Median stiffness (E), kilopascals (kPa)","Median liver stiffness (E). This indicator is presented with one digit to the right of the decimal ratio (e.g. XX.X), and the units for this measure are kilopascals (kPa).",Both males and females 12 YEARS - 150 YEARS,P_LUX.htm
+2017-2020,LUX,LUXSIQR,Stiffness E interquartile range (IQRe),"Stiffness (E) interquartile range (IQRe) of final stiffness measures. This indicator is presented with one digit to the right of the decimal (e.g., XX.X).",Both males and females 12 YEARS - 150 YEARS,P_LUX.htm
+2017-2020,LUX,LUXSIQRM,Ratio: Stiffness IQRe / median E,"Ratio of the stiffness IQRe / median E stiffness value. This indicator is presented as a percent with one digit to the right of the decimal (e.g., XX.X%).",Both males and females 12 YEARS - 150 YEARS,P_LUX.htm
+2017-2020,LUX,LUXCAPM,"Median CAP, decibels per meter (dB/m)","Median controlled attenuated parameter (CAP). This indicator is presented as a whole number (e.g., XXX), and the units for this measure are decibels per meter (dB/m).",Both males and females 12 YEARS - 150 YEARS,P_LUX.htm
+2017-2020,LUX,LUXCPIQR,CAP interquartile range (IQRc),"Controlled attenuated parameter (CAP) interquartile range (IQRc) of final CAP measures. This indicator is presented as a whole number (e.g., XX).",Both males and females 12 YEARS - 150 YEARS,P_LUX.htm
+2017-2020,BIOPRO,SEQN,Respondent Sequence Number,Respondent Sequence Number,Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBXSATSI,Alanine Aminotransferase (ALT) (U/L),Alanine Aminotransferase (ALT) (U/L),Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBDSATLC,ALT Comment Code,Alanine Aminotransferase (ALT) Comment Code,Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBXSAL,"Albumin, refrigerated serum (g/dL)","Albumin, refrigerated serum (g/dL)",Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBDSALSI,"Albumin, refrigerated serum (g/L)","Albumin, refrigerated serum(g/L)",Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBXSAPSI,Alkaline Phosphatase (ALP) (IU/L),Alkaline Phosphatase (ALP) (IU/L),Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBXSASSI,Aspartate Aminotransferase (AST) (U/L),Aspartate Aminotransferase (AST) (U/L),Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBXSC3SI,Bicarbonate (mmol/L),Bicarbonate (mmol/L),Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBXSBU,Blood Urea Nitrogen (mg/dL),Blood Urea Nitrogen (mg/dL),Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBDSBUSI,Blood Urea Nitrogen (mmol/L),Blood Urea Nitrogen (mmol/L),Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBXSCLSI,Chloride (mmol/L),Chloride (mmol/L),Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBXSCK,Creatine Phosphokinase (CPK) (IU/L),Creatine Phosphokinase (CPK) (IU/L),Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBXSCR,"Creatinine, refrigerated serum (mg/dL)","Creatinine, refrigerated serum (mg/dL)",Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBDSCRSI,"Creatinine, refrigerated serum (umol/L)","Creatinine, refrigerated serum (umol/L)",Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBXSGB,Globulin (g/dL),Globulin (g/dL),Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBDSGBSI,Globulin (g/L),Globulin (g/L),Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBXSGL,"Glucose, refrigerated serum (mg/dL)","Glucose, refrigerated serum (mg/dL)",Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBDSGLSI,"Glucose, refrigerated serum (mmol/L)","Glucose, refrigerated serum (mmol/L)",Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBXSGTSI,Gamma Glutamyl Transferase (GGT) (IU/L),Gamma Glutamyl Transferase (GGT) (IU/L),Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBDSGTLC,GGT Comment Code,Gamma Glutamyl Transferase (GGT) Comment Code,Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBXSIR,"Iron, refrigerated serum (ug/dL)","Iron, refrigerated serum (ug/dL)",Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBDSIRSI,"Iron, refrigerated serum (umol/L)","Iron, refrigerated serum (umol/L)",Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBXSLDSI,Lactate Dehydrogenase (LDH) (IU/L),Lactate Dehydrogenase (LDH) (IU/L),Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBXSOSSI,Osmolality (mmol/Kg),Osmolality (mmol/Kg),Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBXSPH,Phosphorus (mg/dL),Phosphorus (mg/dL),Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBDSPHSI,Phosphorus (mmol/L),Phosphorus (mmol/L),Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBXSKSI,Potassium (mmol/L),Potassium (mmol/L),Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBXSNASI,Sodium (mmol/L),Sodium (mmol/L),Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBXSTB,Total Bilirubin (mg/dL),Total Bilirubin (mg/dL),Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBDSTBSI,Total Bilirubin (umol/L),Total Bilirubin (umol/L),Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBDSTBLC,Total Bilirubin Comment Code,Total Bilirubin Comment Code,Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBXSCA,Total Calcium (mg/dL),Total Calcium (mg/dL),Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBDSCASI,Total Calcium (mmol/L),Total Calcium (mmol/L),Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBXSCH,"Cholesterol, refrigerated serum (mg/dL)","Total Cholesterol, refrigerated serum (mg/dL)",Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBDSCHSI,"Cholesterol, refrigerated serum (mmol/L)","Total Cholesterol, refrigerated serum (mmol/L)",Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBXSTP,Total Protein (g/dL),Total Protein (g/dL),Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBDSTPSI,Total Protein (g/L),Total Protein (g/L),Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBXSTR,"Triglycerides, refrig serum (mg/dL)","Triglycerides, refrigerated serum (mg/dL)",Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBDSTRSI,"Triglycerides, refrig serum (mmol/L)","Triglycerides, refrigerated serum (mmol/L)",Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBXSUA,Uric acid (mg/dL),Uric acid (mg/dL),Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,BIOPRO,LBDSUASI,Uric acid (umol/L),Uric acid (umol/L),Both males and females 12 YEARS - 150 YEARS,P_BIOPRO.htm
+2017-2020,CBC,SEQN,Respondent sequence number,Respondent sequence number.,Both males and females 1 YEARS - 150 YEARS,P_CBC.htm
+2017-2020,CBC,LBXWBCSI,White blood cell count (1000 cells/uL),White blood cell count (1000 cells/uL),Both males and females 1 YEARS - 150 YEARS,P_CBC.htm
+2017-2020,CBC,LBXLYPCT,Lymphocyte percent (%),Lymphocyte percent (%),Both males and females 1 YEARS - 150 YEARS,P_CBC.htm
+2017-2020,CBC,LBXMOPCT,Monocyte percent (%),Monocyte percent (%),Both males and females 1 YEARS - 150 YEARS,P_CBC.htm
+2017-2020,CBC,LBXNEPCT,Segmented neutrophils percent (%),Segmented neutrophils percent (%),Both males and females 1 YEARS - 150 YEARS,P_CBC.htm
+2017-2020,CBC,LBXEOPCT,Eosinophils percent (%),Eosinophils percent (%),Both males and females 1 YEARS - 150 YEARS,P_CBC.htm
+2017-2020,CBC,LBXBAPCT,Basophils percent (%),Basophils percent (%),Both males and females 1 YEARS - 150 YEARS,P_CBC.htm
+2017-2020,CBC,LBDLYMNO,Lymphocyte number (1000 cells/uL),Lymphocyte number (1000 cells/uL),Both males and females 1 YEARS - 150 YEARS,P_CBC.htm
+2017-2020,CBC,LBDMONO,Monocyte number (1000 cells/uL),Monocyte number (1000 cells/uL),Both males and females 1 YEARS - 150 YEARS,P_CBC.htm
+2017-2020,CBC,LBDNENO,Segmented neutrophils num (1000 cell/uL),Segmented neutrophils number (1000 cell/uL),Both males and females 1 YEARS - 150 YEARS,P_CBC.htm
+2017-2020,CBC,LBDEONO,Eosinophils number (1000 cells/uL),Eosinophils number (1000 cells/uL),Both males and females 1 YEARS - 150 YEARS,P_CBC.htm
+2017-2020,CBC,LBDBANO,Basophils number (1000 cells/uL),Basophils number (1000 cells/uL),Both males and females 1 YEARS - 150 YEARS,P_CBC.htm
+2017-2020,CBC,LBXRBCSI,Red blood cell count (million cells/uL),Red blood cell count (million cells/uL),Both males and females 1 YEARS - 150 YEARS,P_CBC.htm
+2017-2020,CBC,LBXHGB,Hemoglobin (g/dL),Hemoglobin (g/dL),Both males and females 1 YEARS - 150 YEARS,P_CBC.htm
+2017-2020,CBC,LBXHCT,Hematocrit (%),Hematocrit (%),Both males and females 1 YEARS - 150 YEARS,P_CBC.htm
+2017-2020,CBC,LBXMCVSI,Mean cell volume (fL),Mean cell volume (fL),Both males and females 1 YEARS - 150 YEARS,P_CBC.htm
+2017-2020,CBC,LBXMC,Mean Cell Hgb Conc. (g/dL),Mean cell hemoglobin concentration (g/dL),Both males and females 1 YEARS - 150 YEARS,P_CBC.htm
+2017-2020,CBC,LBXMCHSI,Mean cell hemoglobin (pg),Mean cell hemoglobin (pg),Both males and females 1 YEARS - 150 YEARS,P_CBC.htm
+2017-2020,CBC,LBXRDW,Red cell distribution width (%),Red cell distribution width (%),Both males and females 1 YEARS - 150 YEARS,P_CBC.htm
+2017-2020,CBC,LBXPLTSI,Platelet count (1000 cells/uL),Platelet count (1000 cells/uL),Both males and females 1 YEARS - 150 YEARS,P_CBC.htm
+2017-2020,CBC,LBXMPSI,Mean platelet volume (fL),Mean platelet volume (fL),Both males and females 1 YEARS - 150 YEARS,P_CBC.htm
+2017-2020,CBC,LBXNRBC,Nucleated red blood cells (/100 WBC),Nucleated red blood cells (/100 WBC),Both males and females 1 YEARS - 150 YEARS,P_CBC.htm
+2017-2020,BMX,SEQN,Respondent sequence number,Respondent sequence number.,Both males and females 0 YEARS - 150 YEARS,P_BMX.htm
+2017-2020,BMX,BMDSTATS,Body Measures Component Status Code,Body Measures Component status Code,Both males and females 0 YEARS - 150 YEARS,P_BMX.htm
+2017-2020,BMX,BMXWT,Weight (kg),Weight (kg),Both males and females 0 YEARS - 150 YEARS,P_BMX.htm
+2017-2020,BMX,BMIWT,Weight Comment,Weight Comment,Both males and females 0 YEARS - 150 YEARS,P_BMX.htm
+2017-2020,BMX,BMXRECUM,Recumbent Length (cm),Recumbent Length (cm),Both males and females 0 YEARS - 47 MONTHS,P_BMX.htm
+2017-2020,BMX,BMIRECUM,Recumbent Length Comment,Recumbent Length Comment,Both males and females 0 MONTHS - 47 MONTHS,P_BMX.htm
+2017-2020,BMX,BMXHEAD,Head Circumference (cm),Head Circumference (cm),Both males and females 0 YEARS - 6 MONTHS,P_BMX.htm
+2017-2020,BMX,BMIHEAD,Head Circumference Comment,Head Circumference Comment,Both males and females 0 MONTHS - 6 MONTHS,P_BMX.htm
+2017-2020,BMX,BMXHT,Standing Height (cm),Standing Height (cm),Both males and females 2 YEARS - 150 YEARS,P_BMX.htm
+2017-2020,BMX,BMIHT,Standing Height Comment,Standing Height Comment,Both males and females 2 YEARS - 150 YEARS,P_BMX.htm
+2017-2020,BMX,BMXBMI,Body Mass Index (kg/m**2),Body Mass Index (kg/m**2),Both males and females 2 YEARS - 150 YEARS,P_BMX.htm
+2017-2020,BMX,BMDBMIC,BMI Category - Children/Youth,BMI Category - Children/Youth,Both males and females 2 YEARS - 19 YEARS,P_BMX.htm
+2017-2020,BMX,BMXLEG,Upper Leg Length (cm),Upper Leg Length (cm),Both males and females 8 YEARS - 150 YEARS,P_BMX.htm
+2017-2020,BMX,BMILEG,Upper Leg Length Comment,Upper Leg Length Comment,Both males and females 8 YEARS - 150 YEARS,P_BMX.htm
+2017-2020,BMX,BMXARML,Upper Arm Length (cm),Upper Arm Length (cm),Both males and females 2 MONTHS - 150 YEARS,P_BMX.htm
+2017-2020,BMX,BMIARML,Upper Arm Length Comment,Upper Arm Length Comment,Both males and females 2 MONTHS - 150 YEARS,P_BMX.htm
+2017-2020,BMX,BMXARMC,Arm Circumference (cm),Arm Circumference (cm),Both males and females 2 MONTHS - 150 YEARS,P_BMX.htm
+2017-2020,BMX,BMIARMC,Arm Circumference Comment,Arm Circumference Comment,Both males and females 2 MONTHS - 150 YEARS,P_BMX.htm
+2017-2020,BMX,BMXWAIST,Waist Circumference (cm),Waist Circumference (cm),Both males and females 2 YEARS - 150 YEARS,P_BMX.htm
+2017-2020,BMX,BMIWAIST,Waist Circumference Comment,Waist Circumference Comment,Both males and females 2 YEARS - 150 YEARS,P_BMX.htm
+2017-2020,BMX,BMXHIP,Hip Circumference (cm),Hip Circumference (cm),Both males and females 12 YEARS - 150 YEARS,P_BMX.htm
+2017-2020,BMX,BMIHIP,Hip Circumference Comment,Hip Circumference Comment,Both males and females 12 YEARS - 150 YEARS,P_BMX.htm
+2017-2020,TRIGLY,SEQN,Respondent sequence number,Respondent sequence number,Both males and females 12 YEARS - 150 YEARS,P_TRIGLY.htm
+2017-2020,TRIGLY,WTSAFPRP,Fasting Subsample Weight,Fasting Subsample Weight,Both males and females 12 YEARS - 150 YEARS,P_TRIGLY.htm
+2017-2020,TRIGLY,LBXTR,Triglyceride (mg/dL),Triglyceride (mg/dL),Both males and females 12 YEARS - 150 YEARS,P_TRIGLY.htm
+2017-2020,TRIGLY,LBDTRSI,Triglyceride (mmol/L),Triglyceride (mmol/L),Both males and females 12 YEARS - 150 YEARS,P_TRIGLY.htm
+2017-2020,TRIGLY,LBDLDL,"LDL-Cholesterol, Friedewald (mg/dL)","LDL-Cholesterol, Friedewald equation (mg/dL). LBDLDL = (LBXTC-(LBDHDD + LBXTR/5), round to 0 decimal places) for LBXTR less than 400 mg/dL, and missing for LBXTR greater than 400 mg/dL. LBDHDD from public release file P_HDL",Both males and females 12 YEARS - 150 YEARS,P_TRIGLY.htm
+2017-2020,TRIGLY,LBDLDLSI,"LDL-Cholesterol, Friedewald (mmol/L)","LDL-Cholesterol, Friedewald equation (mmol/L)",Both males and females 12 YEARS - 150 YEARS,P_TRIGLY.htm
+2017-2020,TRIGLY,LBDLDLM,"LDL-Cholesterol, Martin-Hopkins (mg/dL)","LDL-Cholesterol, Martin-Hopkins equation (mg/dL). LBDLDLM = (LBXTC-(LBDHDD + LBXTR/Adjustable Factor), round to 0 decimal places) for LBXTR less than 400 mg/dL, and missing for LBXTR greater than 400 mg/dL. LBDHDD from public release file P_HDL",Both males and females 12 YEARS - 150 YEARS,P_TRIGLY.htm
+2017-2020,TRIGLY,LBDLDMSI,"LDL-Cholesterol, Martin-Hopkins (mmol/L)","LDL-Cholesterol, Martin-Hopkins equation (mmol/L)",Both males and females 12 YEARS - 150 YEARS,P_TRIGLY.htm
+2017-2020,TRIGLY,LBDLDLN,"LDL-Cholesterol, NIH equation 2 (mg/dL)","LBDLDLN = (LBXTC/0.948 – LBDHDD/0.971 – (LBXTR/8.56 + (LBXTR * (LBXTC – LBDHDD))/2140 – LBXTR^2/16100) – 9.44), round 0 decimal places) for LBXTR less than 800 mg/dL, and missing for LBXTR GE 800 mg/dL. ^2 stands for power=2, or squared. LBDHDD from public release file P_HDL",Both males and females 12 YEARS - 150 YEARS,P_TRIGLY.htm
+2017-2020,TRIGLY,LBDLDNSI,"LDL-Cholesterol, NIH equation 2 (mmol/L)","LDL-Cholesterol, NIH equation 2 (mmol/L)",Both males and females 12 YEARS - 150 YEARS,P_TRIGLY.htm

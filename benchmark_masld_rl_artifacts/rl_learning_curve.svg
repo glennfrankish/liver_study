@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="480" viewBox="0 0 900 480" role="img" aria-labelledby="title description">
+<title id="title">MASLD feature-block search progress</title>
+<desc id="description">Best development cross-validation average precision and the number of unique feature states evaluated over Q-learning episodes.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<text x="450.0" y="25" text-anchor="middle" font-family="sans-serif" font-size="17">MASLD feature-block search progress</text>
+<line x1="82" y1="48.0" x2="808" y2="48.0" stroke="#dddddd"/>
+<text x="72" y="52.0" text-anchor="end" font-family="sans-serif" font-size="12">0.686</text>
+<line x1="82" y1="140.0" x2="808" y2="140.0" stroke="#dddddd"/>
+<text x="72" y="144.0" text-anchor="end" font-family="sans-serif" font-size="12">0.642</text>
+<line x1="82" y1="232.0" x2="808" y2="232.0" stroke="#dddddd"/>
+<text x="72" y="236.0" text-anchor="end" font-family="sans-serif" font-size="12">0.598</text>
+<line x1="82" y1="324.0" x2="808" y2="324.0" stroke="#dddddd"/>
+<text x="72" y="328.0" text-anchor="end" font-family="sans-serif" font-size="12">0.554</text>
+<line x1="82" y1="416.0" x2="808" y2="416.0" stroke="#dddddd"/>
+<text x="72" y="420.0" text-anchor="end" font-family="sans-serif" font-size="12">0.510</text>
+<line x1="82" y1="416" x2="808" y2="416" stroke="#555"/>
+<line x1="82" y1="48" x2="82" y2="416" stroke="#555"/>
+<line x1="808" y1="48" x2="808" y2="416" stroke="#555"/>
+<line x1="82" y1="374.0" x2="808" y2="374.0" stroke="#c43c39" stroke-dasharray="7 5"/>
+<polyline points="82.0,204.9 89.3,131.6 96.5,131.6 103.8,125.0 111.0,125.0 118.3,125.0 125.6,125.0 132.8,125.0 140.1,125.0 147.3,125.0 154.6,96.7 161.9,96.7 169.1,96.7 176.4,90.0 183.6,90.0 190.9,90.0 198.2,90.0 205.4,90.0 212.7,90.0 219.9,90.0 227.2,90.0 234.5,90.0 241.7,90.0 249.0,90.0 256.2,90.0 263.5,90.0 270.8,90.0 278.0,90.0 285.3,90.0 292.5,90.0 299.8,90.0 307.1,90.0 314.3,90.0 321.6,90.0 328.8,90.0 336.1,90.0 343.4,90.0 350.6,90.0 357.9,90.0 365.1,90.0 372.4,90.0 379.7,90.0 386.9,90.0 394.2,90.0 401.4,90.0 408.7,90.0 416.0,90.0 423.2,90.0 430.5,90.0 437.7,90.0 445.0,90.0 452.3,90.0 459.5,90.0 466.8,90.0 474.0,90.0 481.3,90.0 488.6,90.0 495.8,90.0 503.1,90.0 510.3,90.0 517.6,90.0 524.9,90.0 532.1,90.0 539.4,90.0 546.6,90.0 553.9,90.0 561.2,90.0 568.4,90.0 575.7,90.0 582.9,90.0 590.2,90.0 597.5,90.0 604.7,90.0 612.0,90.0 619.2,90.0 626.5,90.0 633.8,90.0 641.0,90.0 648.3,90.0 655.5,90.0 662.8,90.0 670.1,90.0 677.3,90.0 684.6,90.0 691.8,90.0 699.1,90.0 706.4,90.0 713.6,90.0 720.9,90.0 728.1,90.0 735.4,90.0 742.7,90.0 749.9,90.0 757.2,90.0 764.4,90.0 771.7,90.0 779.0,90.0 786.2,90.0 793.5,90.0 800.7,90.0 808.0,90.0" fill="none" stroke="#2468a2" stroke-width="2.5"/>
+<polyline points="82.0,354.7 89.3,328.4 96.5,302.1 103.8,267.0 111.0,240.8 118.3,240.8 125.6,214.5 132.8,205.7 140.1,205.7 147.3,197.0 154.6,161.9 161.9,135.6 169.1,135.6 176.4,118.1 183.6,118.1 190.9,109.3 198.2,109.3 205.4,109.3 212.7,109.3 219.9,109.3 227.2,109.3 234.5,100.6 241.7,91.8 249.0,91.8 256.2,91.8 263.5,83.0 270.8,83.0 278.0,83.0 285.3,83.0 292.5,83.0 299.8,83.0 307.1,65.5 314.3,65.5 321.6,65.5 328.8,65.5 336.1,65.5 343.4,65.5 350.6,65.5 357.9,65.5 365.1,65.5 372.4,65.5 379.7,65.5 386.9,65.5 394.2,65.5 401.4,65.5 408.7,56.8 416.0,56.8 423.2,56.8 430.5,56.8 437.7,56.8 445.0,56.8 452.3,56.8 459.5,56.8 466.8,56.8 474.0,56.8 481.3,56.8 488.6,56.8 495.8,56.8 503.1,56.8 510.3,56.8 517.6,48.0 524.9,48.0 532.1,48.0 539.4,48.0 546.6,48.0 553.9,48.0 561.2,48.0 568.4,48.0 575.7,48.0 582.9,48.0 590.2,48.0 597.5,48.0 604.7,48.0 612.0,48.0 619.2,48.0 626.5,48.0 633.8,48.0 641.0,48.0 648.3,48.0 655.5,48.0 662.8,48.0 670.1,48.0 677.3,48.0 684.6,48.0 691.8,48.0 699.1,48.0 706.4,48.0 713.6,48.0 720.9,48.0 728.1,48.0 735.4,48.0 742.7,48.0 749.9,48.0 757.2,48.0 764.4,48.0 771.7,48.0 779.0,48.0 786.2,48.0 793.5,48.0 800.7,48.0 808.0,48.0" fill="none" stroke="#777777" stroke-width="1.5" stroke-dasharray="3 4"/>
+<text x="445.0" y="464" text-anchor="middle" font-family="sans-serif" font-size="13">Q-learning episode</text>
+<text transform="translate(20 232.0) rotate(-90)" text-anchor="middle" font-family="sans-serif" font-size="13">Best weighted CV average precision</text>
+<text transform="translate(882 232.0) rotate(90)" text-anchor="middle" font-family="sans-serif" font-size="13">Unique feature states evaluated (max 42)</text>
+<line x1="100" y1="66" x2="124" y2="66" stroke="#2468a2" stroke-width="2.5"/>
+<text x="130" y="70" font-family="sans-serif" font-size="12">Best development CV AP</text>
+<line x1="302" y1="66" x2="326" y2="66" stroke="#c43c39" stroke-dasharray="7 5"/>
+<text x="332" y="70" font-family="sans-serif" font-size="12">Baseline CV AP</text>
+<line x1="472" y1="66" x2="496" y2="66" stroke="#777777" stroke-dasharray="3 4"/>
+<text x="502" y="70" font-family="sans-serif" font-size="12">States evaluated</text>
+</svg>

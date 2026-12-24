@@ -1,0 +1,222 @@
+{
+  "run_date": "2026-12-23T10:25:58+11:00",
+  "target_mode": "diagnosis",
+  "target_names": [
+    "MCQ510A",
+    "unspecified_liver_condition"
+  ],
+  "positive_class": null,
+  "survey_weight": "WTMECPRP",
+  "survey_design_columns": [
+    "SDMVSTRA",
+    "SDMVPSU"
+  ],
+  "feature_columns": [
+    "RIDAGEYR",
+    "RIAGENDR",
+    "RIDRETH3",
+    "DMDEDUC2",
+    "INDFMPIR",
+    "LUAXSTAT",
+    "LUARXNC",
+    "LUARXND",
+    "LUARXIN",
+    "LUAPNME",
+    "LUANMVGP",
+    "LUANMTGP",
+    "LUXSMED",
+    "LUXSIQR",
+    "LUXSIQRM",
+    "LUXCAPM",
+    "LUXCPIQR",
+    "LBXSATSI",
+    "LBXSASSI",
+    "LBXSGTSI",
+    "LBXSAPSI",
+    "LBXSTB",
+    "LBXPLTSI",
+    "BMXWT",
+    "BMXHT",
+    "BMXBMI",
+    "BMXWAIST"
+  ],
+  "rows": 439,
+  "class_counts": {
+    "MCQ510A": 193,
+    "unspecified_liver_condition": 246
+  },
+  "development_rows": 291,
+  "test_rows": 148,
+  "cv_splits": 3,
+  "cv_repeats": 2,
+  "selection_metric": "macro_f1",
+  "selected_model": "catboost",
+  "selected_threshold": null,
+  "selected_test": {
+    "accuracy": 0.6333755707802212,
+    "balanced_accuracy": 0.626564465490668,
+    "macro_f1": 0.6238072404910451,
+    "brier_score": 0.4498440609168324,
+    "log_loss": 0.6593305123004705,
+    "confusion_matrix_weighted": [
+      [
+        887730.0064760001,
+        883849.9669460002
+      ],
+      [
+        489723.45544900006,
+        1485237.4803589997
+      ]
+    ],
+    "classes": [
+      "MCQ510A",
+      "unspecified_liver_condition"
+    ]
+  },
+  "test_prevalence_weighted": null,
+  "majority_class_accuracy": 0.47285750145087846,
+  "subgroup_metrics": {},
+  "models": {
+    "logistic": {
+      "cv_oof": {
+        "accuracy": 0.6076771722789004,
+        "balanced_accuracy": 0.6085758648252102,
+        "macro_f1": 0.6067618516190099,
+        "brier_score": 0.5448159567375851,
+        "log_loss": 0.7920277012802401,
+        "confusion_matrix_weighted": [
+          [
+            2046790.5336779999,
+            1668871.5559260002
+          ],
+          [
+            1201909.662119,
+            2399823.554384
+          ]
+        ],
+        "classes": [
+          "MCQ510A",
+          "unspecified_liver_condition"
+        ]
+      },
+      "cv_fold_balanced_accuracy_mean": 0.6038569681431062,
+      "cv_fold_balanced_accuracy_std": 0.06251546056999101,
+      "test": {
+        "accuracy": 0.5864536958886615,
+        "balanced_accuracy": 0.5861563948507509,
+        "macro_f1": 0.5858776499632103,
+        "brier_score": 0.5478766382654463,
+        "log_loss": 0.7671515643777332,
+        "confusion_matrix_weighted": [
+          [
+            1028720.5707719999,
+            742859.4026500002
+          ],
+          [
+            806508.743564,
+            1168452.1922439996
+          ]
+        ],
+        "classes": [
+          "MCQ510A",
+          "unspecified_liver_condition"
+        ]
+      }
+    },
+    "catboost": {
+      "cv_oof": {
+        "accuracy": 0.679959936715389,
+        "balanced_accuracy": 0.6811525875497821,
+        "macro_f1": 0.6785599129104144,
+        "brier_score": 0.4712943076782315,
+        "log_loss": 0.709891851562402,
+        "confusion_matrix_weighted": [
+          [
+            2246308.3711310006,
+            1469353.7184730002
+          ],
+          [
+            872505.938372,
+            2729227.2781310026
+          ]
+        ],
+        "classes": [
+          "MCQ510A",
+          "unspecified_liver_condition"
+        ]
+      },
+      "cv_fold_balanced_accuracy_mean": 0.6597599943667182,
+      "cv_fold_balanced_accuracy_std": 0.02714596568255044,
+      "test": {
+        "accuracy": 0.6333755707802212,
+        "balanced_accuracy": 0.626564465490668,
+        "macro_f1": 0.6238072404910451,
+        "brier_score": 0.4498440609168324,
+        "log_loss": 0.6593305123004705,
+        "confusion_matrix_weighted": [
+          [
+            887730.0064760001,
+            883849.9669460002
+          ],
+          [
+            489723.45544900006,
+            1485237.4803589997
+          ]
+        ],
+        "classes": [
+          "MCQ510A",
+          "unspecified_liver_condition"
+        ]
+      }
+    },
+    "autoencoder": {
+      "cv_oof": {
+        "accuracy": 0.5368613648944711,
+        "balanced_accuracy": 0.5368875111030296,
+        "macro_f1": 0.5368406988008951,
+        "brier_score": 0.5077451386806251,
+        "log_loss": 0.707732122697235,
+        "confusion_matrix_weighted": [
+          [
+            1988652.8147989998,
+            1727009.274805
+          ],
+          [
+            1661959.1997929995,
+            1939774.01671
+          ]
+        ],
+        "classes": [
+          "MCQ510A",
+          "unspecified_liver_condition"
+        ]
+      },
+      "cv_fold_balanced_accuracy_mean": 0.5200738999900717,
+      "cv_fold_balanced_accuracy_std": 0.08266519384853756,
+      "test": {
+        "accuracy": 0.6220472052400399,
+        "balanced_accuracy": 0.6257990655733483,
+        "macro_f1": 0.6215798546978145,
+        "brier_score": 0.45964094531537936,
+        "log_loss": 0.6511959782125339,
+        "confusion_matrix_weighted": [
+          [
+            1231094.300114,
+            540485.6733080001
+          ],
+          [
+            875529.9340179999,
+            1099431.00179
+          ]
+        ],
+        "classes": [
+          "MCQ510A",
+          "unspecified_liver_condition"
+        ]
+      }
+    }
+  },
+  "skipped_models": {
+    "tabpfn": "Not run: TabPFN model-weight license acceptance is required."
+  }
+}
